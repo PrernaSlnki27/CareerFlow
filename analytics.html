@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Analytics | CareerFlow AI</title>
+
+    <!-- Google Font -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+
+    <!-- Chart.js -->
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="css/style.css" />
+
+    <link rel="stylesheet" href="css/layout.css" />
+
+    <link rel="stylesheet" href="css/components.css" />
+
+    <link rel="stylesheet" href="css/analytics.css" />
+
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+
+  <body>
+    <div class="app-container">
+      <!-- Sidebar -->
+
+      <aside class="sidebar">
+        <div class="logo">
+          <div class="logo-icon">CF</div>
+
+          <div>
+            <h2>CareerFlow AI</h2>
+
+            <span>Placement Operating System</span>
+          </div>
+        </div>
+
+        <nav class="sidebar-nav">
+          <a href="index.html">
+            <i class="fa-solid fa-house"></i>
+
+            <span>Dashboard</span>
+          </a>
+
+          <a href="applications.html">
+            <i class="fa-solid fa-briefcase"></i>
+
+            <span>Applications</span>
+          </a>
+
+          <a href="analytics.html" class="active">
+            <i class="fa-solid fa-chart-line"></i>
+
+            <span>Analytics</span>
+          </a>
+        </nav>
+
+        <div class="sidebar-footer">
+          <div class="goal-card">
+            <h4>Placement Goal</h4>
+
+            <div class="progress-bar">
+              <div id="sidebarProgress" class="progress-fill"></div>
+            </div>
+
+            <p>
+              <span id="sidebarProgressText"> 0% </span>
+
+              Completed
+            </p>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Main -->
+
+      <main class="main-content">
+        <header class="topbar">
+          <div>
+            <span class="page-label"> Analytics </span>
+
+            <h1>Placement Performance Dashboard</h1>
+
+            <p>
+              Visualize your progress, interview success, and application
+              trends.
+            </p>
+          </div>
+        </header>
+
+        <!-- KPI Cards -->
+
+        <section class="stats-grid">
+          <div class="mini-stat">
+            <div class="mini-icon blue">
+              <i class="fa-solid fa-file-circle-check"></i>
+            </div>
+
+            <div>
+              <h3 id="analyticsApplications">0</h3>
+
+              <span> Applications </span>
+            </div>
+          </div>
+
+          <div class="mini-stat">
+            <div class="mini-icon orange">
+              <i class="fa-solid fa-user-check"></i>
+            </div>
+
+            <div>
+              <h3 id="analyticsInterviews">0</h3>
+
+              <span> Interviews </span>
+            </div>
+          </div>
+
+          <div class="mini-stat">
+            <div class="mini-icon green">
+              <i class="fa-solid fa-trophy"></i>
+            </div>
+
+            <div>
+              <h3 id="analyticsOffers">0</h3>
+
+              <span> Offers </span>
+            </div>
+          </div>
+
+          <div class="mini-stat">
+            <div class="mini-icon purple">
+              <i class="fa-solid fa-chart-pie"></i>
+            </div>
+
+            <div>
+              <h3 id="analyticsSuccess">0%</h3>
+
+              <span> Success Rate </span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Charts -->
+
+        <section class="analytics-grid">
+          <div class="chart-card">
+            <div class="section-title">
+              <h2>Monthly Applications</h2>
+            </div>
+
+            <canvas id="applicationsChart"></canvas>
+          </div>
+
+          <div class="chart-card">
+            <div class="section-title">
+              <h2>Status Distribution</h2>
+            </div>
+
+            <canvas id="statusChart"></canvas>
+          </div>
+
+          <div class="chart-card large">
+            <div class="section-title">
+              <h2>Application Timeline</h2>
+            </div>
+
+            <canvas id="timelineChart"></canvas>
+          </div>
+
+          <div class="insight-card">
+            <div class="section-title">
+              <h2>AI Insights</h2>
+            </div>
+
+            <ul class="insight-list">
+              <li>Apply consistently every week.</li>
+
+              <li>Increase interview conversion rate.</li>
+
+              <li>Follow up after one week.</li>
+
+              <li>Track deadlines carefully.</li>
+            </ul>
+          </div>
+
+          <div class="chart-card">
+            <div class="section-title">
+              <h2>Company Distribution</h2>
+            </div>
+
+            <canvas id="companyChart"></canvas>
+          </div>
+
+          <div class="chart-card">
+            <div class="section-title">
+              <h2>Interview Funnel</h2>
+            </div>
+
+            <canvas id="funnelChart"></canvas>
+          </div>
+        </section>
+
+        <!-- Bottom Section -->
+
+        <section class="analytics-bottom">
+          <div class="performance-card">
+            <div class="section-title">
+              <h2>Performance Summary</h2>
+            </div>
+
+            <div class="performance-grid">
+              <div class="performance-item">
+                <h3 id="bestCompany">—</h3>
+
+                <span> Most Applied Company </span>
+              </div>
+
+              <div class="performance-item">
+                <h3 id="bestRole">—</h3>
+
+                <span> Most Applied Role </span>
+              </div>
+
+              <div class="performance-item">
+                <h3 id="highestPackage">0 LPA</h3>
+
+                <span> Highest Package Applied </span>
+              </div>
+
+              <div class="performance-item">
+                <h3 id="averagePackage">0 LPA</h3>
+
+                <span> Average Package </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-card">
+            <div class="section-title">
+              <h2>Activity Timeline</h2>
+            </div>
+
+            <div id="activityTimeline" class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+
+                <div>
+                  <h4>Start Your Journey</h4>
+
+                  <p>Your application activity will appear here.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="js/storage.js"></script>
+
+    <script src="js/utils.js"></script>
+
+    <script src="js/analytics.js"></script>
+  </body>
+</html>

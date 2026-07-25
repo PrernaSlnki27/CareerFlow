@@ -1,0 +1,683 @@
+/* ==========================================================
+   CAREERFLOW AI
+   DASHBOARD PAGE
+========================================================== */
+
+/* ==========================================================
+   HERO SECTION
+========================================================== */
+
+.hero-card {
+  position: relative;
+
+  overflow: hidden;
+
+  min-height: 320px;
+
+  display: grid;
+
+  grid-template-columns: 2fr 1fr;
+
+  gap: 40px;
+
+  align-items: center;
+}
+
+.hero-card::after {
+  content: "";
+
+  position: absolute;
+
+  width: 450px;
+
+  height: 450px;
+
+  right: -180px;
+
+  bottom: -180px;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.hero-left {
+  position: relative;
+
+  z-index: 2;
+}
+
+.hero-left h2 {
+  margin-bottom: 18px;
+}
+
+.hero-left p {
+  max-width: 620px;
+}
+
+.hero-buttons {
+  margin-top: 30px;
+
+  display: flex;
+
+  gap: 18px;
+
+  flex-wrap: wrap;
+}
+
+.hero-right {
+  display: flex;
+
+  justify-content: center;
+}
+
+.hero-progress-card {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 18px;
+}
+
+.hero-progress-card h2 {
+  font-size: 3.2rem;
+
+  color: #fff;
+}
+
+.hero-progress-card p {
+  color: rgba(255, 255, 255, 0.9);
+
+  text-align: center;
+}
+
+/* ==========================================================
+   DASHBOARD GRID
+========================================================== */
+
+.dashboard-grid {
+  margin-top: 36px;
+}
+
+.left-column,
+.right-column {
+  gap: 28px;
+}
+
+/* ==========================================================
+   RECENT APPLICATIONS
+========================================================== */
+
+.recent-applications {
+  background: #fff;
+
+  border-radius: 24px;
+
+  padding: 28px;
+
+  box-shadow: var(--shadow);
+}
+
+.application-item {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  gap: 20px;
+
+  padding: 18px 0;
+
+  border-bottom: 1px solid var(--border);
+}
+
+.application-item:last-child {
+  border-bottom: none;
+}
+
+.application-company {
+  display: flex;
+
+  align-items: center;
+
+  gap: 16px;
+}
+
+.company-logo {
+  width: 52px;
+
+  height: 52px;
+
+  border-radius: 16px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  background: #eff6ff;
+
+  color: var(--primary);
+
+  font-size: 1.2rem;
+
+  font-weight: 700;
+}
+
+.company-details h4 {
+  margin-bottom: 4px;
+}
+
+.company-details span {
+  color: var(--text-light);
+
+  font-size: 0.88rem;
+}
+
+/* ==========================================================
+   QUICK ACTIONS
+========================================================== */
+
+.quick-actions {
+  background: #fff;
+
+  border-radius: 24px;
+
+  padding: 28px;
+
+  box-shadow: var(--shadow);
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 18px;
+}
+
+/* ==========================================================
+   INTERVIEW WIDGET
+========================================================== */
+
+.interview-widget {
+  background: #fff;
+
+  border-radius: 24px;
+
+  padding: 28px;
+
+  box-shadow: var(--shadow);
+}
+
+.interview-item {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  padding: 18px 0;
+
+  border-bottom: 1px solid var(--border);
+}
+
+.interview-item:last-child {
+  border-bottom: none;
+}
+
+.interview-info h4 {
+  margin-bottom: 6px;
+}
+
+.interview-info p {
+  font-size: 0.88rem;
+}
+
+/* ==========================================================
+   PROGRESS WIDGET
+========================================================== */
+
+.progress-widget {
+  background: #fff;
+
+  border-radius: 24px;
+
+  padding: 28px;
+
+  box-shadow: var(--shadow);
+}
+
+.progress-widget .progress-bar {
+  margin: 18px 0;
+}
+
+.progress-stats {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+}
+
+.progress-stats span {
+  font-size: 0.88rem;
+
+  color: var(--text-light);
+}
+
+/* ==========================================================
+   GOALS CARD
+========================================================== */
+
+.goals-card {
+  background: #fff;
+
+  border-radius: 24px;
+
+  padding: 28px;
+
+  box-shadow: var(--shadow);
+}
+
+.goal-item {
+  margin-bottom: 20px;
+}
+
+.goal-item:last-child {
+  margin-bottom: 0;
+}
+
+.goal-item h4 {
+  margin-bottom: 10px;
+}
+
+/* ==========================================================
+   DASHBOARD TIMELINE
+========================================================== */
+
+.dashboard-timeline {
+  background: #fff;
+
+  border-radius: 24px;
+
+  padding: 28px;
+
+  box-shadow: var(--shadow);
+}
+
+.dashboard-timeline .timeline {
+  margin-top: 20px;
+}
+
+/* ==========================================================
+   ACTIVITY FEED
+========================================================== */
+
+.activity-feed {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 20px;
+}
+
+.feed-item {
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 16px;
+
+  padding-bottom: 18px;
+
+  border-bottom: 1px solid var(--border);
+}
+
+.feed-item:last-child {
+  border-bottom: none;
+
+  padding-bottom: 0;
+}
+
+.feed-icon {
+  width: 48px;
+
+  height: 48px;
+
+  border-radius: 14px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  background: #eff6ff;
+
+  color: var(--primary);
+
+  flex-shrink: 0;
+}
+
+.feed-content h4 {
+  margin-bottom: 6px;
+
+  font-size: 1rem;
+}
+
+.feed-content p {
+  font-size: 0.9rem;
+}
+
+.feed-content span {
+  display: block;
+
+  margin-top: 6px;
+
+  color: var(--text-light);
+
+  font-size: 0.8rem;
+}
+
+/* ==========================================================
+   ACHIEVEMENT CARD
+========================================================== */
+
+.achievement-card {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+
+  color: #fff;
+
+  border-radius: 24px;
+
+  padding: 30px;
+
+  position: relative;
+
+  overflow: hidden;
+}
+
+.achievement-card::before {
+  content: "";
+
+  position: absolute;
+
+  width: 220px;
+
+  height: 220px;
+
+  border-radius: 50%;
+
+  right: -70px;
+
+  top: -70px;
+
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.achievement-card h3 {
+  color: #fff;
+
+  margin-bottom: 12px;
+}
+
+.achievement-card p {
+  color: rgba(255, 255, 255, 0.92);
+
+  margin-bottom: 22px;
+}
+
+.achievement-count {
+  font-size: 3rem;
+
+  font-weight: 800;
+}
+
+/* ==========================================================
+   UPCOMING DEADLINES
+========================================================== */
+
+.deadline-card {
+  background: #fff;
+
+  border-radius: 24px;
+
+  padding: 28px;
+
+  box-shadow: var(--shadow);
+}
+
+.deadline-item {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  gap: 18px;
+
+  padding: 16px 0;
+
+  border-bottom: 1px solid var(--border);
+}
+
+.deadline-item:last-child {
+  border-bottom: none;
+}
+
+.deadline-date {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 64px;
+
+  height: 64px;
+
+  border-radius: 18px;
+
+  background: #eff6ff;
+
+  color: var(--primary);
+
+  font-weight: 700;
+}
+
+.deadline-date strong {
+  font-size: 1.3rem;
+}
+
+.deadline-info {
+  flex: 1;
+}
+
+.deadline-info h4 {
+  margin-bottom: 5px;
+}
+
+.deadline-info p {
+  font-size: 0.88rem;
+}
+
+/* ==========================================================
+   EMPTY DASHBOARD
+========================================================== */
+
+.dashboard-empty {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  text-align: center;
+
+  padding: 70px 30px;
+
+  background: #fff;
+
+  border-radius: 24px;
+
+  box-shadow: var(--shadow);
+}
+
+.dashboard-empty i {
+  font-size: 3.5rem;
+
+  color: var(--primary);
+
+  margin-bottom: 24px;
+}
+
+.dashboard-empty h3 {
+  margin-bottom: 12px;
+}
+
+.dashboard-empty p {
+  max-width: 480px;
+
+  margin-bottom: 28px;
+}
+
+/* ==========================================================
+   MOTIVATIONAL QUOTE
+========================================================== */
+
+.quote-card {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+
+  border-radius: 24px;
+
+  padding: 28px;
+
+  color: #fff;
+
+  box-shadow: var(--shadow);
+}
+
+.quote-card i {
+  font-size: 2rem;
+
+  opacity: 0.25;
+
+  margin-bottom: 18px;
+}
+
+.quote-card blockquote {
+  font-size: 1.05rem;
+
+  line-height: 1.8;
+
+  margin-bottom: 18px;
+}
+
+.quote-card cite {
+  font-style: normal;
+
+  color: #cbd5e1;
+
+  font-size: 0.9rem;
+}
+
+/* ==========================================================
+   STREAK CARD
+========================================================== */
+
+.streak-card {
+  background: #fff;
+
+  border-radius: 24px;
+
+  padding: 28px;
+
+  box-shadow: var(--shadow);
+
+  text-align: center;
+}
+
+.streak-number {
+  font-size: 3rem;
+
+  font-weight: 800;
+
+  color: var(--warning);
+
+  margin: 18px 0;
+}
+
+.streak-card p {
+  margin-bottom: 20px;
+}
+
+/* ==========================================================
+   DASHBOARD ANIMATIONS
+========================================================== */
+
+.hero-card,
+.recent-applications,
+.quick-actions,
+.interview-widget,
+.progress-widget,
+.goals-card,
+.dashboard-timeline,
+.deadline-card,
+.quote-card,
+.streak-card,
+.achievement-card {
+  animation: fadeUp 0.5s ease both;
+}
+
+.application-item {
+  transition: var(--transition);
+}
+
+.application-item:hover {
+  transform: translateX(8px);
+}
+
+.deadline-item {
+  transition: var(--transition);
+}
+
+.deadline-item:hover {
+  transform: translateX(8px);
+}
+
+/* ==========================================================
+   DASHBOARD HELPERS
+========================================================== */
+
+.dashboard-divider {
+  width: 100%;
+
+  height: 1px;
+
+  background: var(--border);
+
+  margin: 26px 0;
+}
+
+.dashboard-note {
+  padding: 16px 18px;
+
+  border-radius: 14px;
+
+  background: #eff6ff;
+
+  color: var(--primary);
+
+  font-size: 0.9rem;
+
+  font-weight: 600;
+}

@@ -1,0 +1,769 @@
+/* ==========================================================
+   CAREERFLOW AI
+   COMPONENTS
+========================================================== */
+
+/* ==========================================================
+   APPLICATION CARD
+========================================================== */
+
+.application-card {
+  background: #ffffff;
+
+  border: 1px solid var(--border);
+
+  border-radius: 24px;
+
+  padding: 26px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 20px;
+
+  transition: var(--transition);
+
+  box-shadow: var(--shadow);
+
+  position: relative;
+
+  overflow: hidden;
+}
+
+.application-card::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+
+  left: 0;
+
+  width: 100%;
+
+  height: 5px;
+
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+}
+
+.application-card:hover {
+  transform: translateY(-8px);
+
+  box-shadow: var(--shadow-hover);
+}
+
+.application-header {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: flex-start;
+
+  gap: 18px;
+}
+
+.company-info h3 {
+  font-size: 1.35rem;
+
+  color: var(--text);
+
+  margin-bottom: 6px;
+}
+
+.company-info p {
+  color: var(--text-light);
+
+  font-size: 0.92rem;
+}
+
+.application-actions {
+  display: flex;
+
+  gap: 10px;
+}
+
+.application-actions button {
+  width: 40px;
+
+  height: 40px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: #f8fafc;
+
+  color: var(--text-light);
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  transition: var(--transition);
+}
+
+.application-actions button:hover {
+  background: var(--primary);
+
+  color: #fff;
+}
+
+/* ==========================================================
+   DETAILS
+========================================================== */
+
+.application-details {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 16px;
+}
+
+.detail-item {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 6px;
+}
+
+.detail-item span {
+  font-size: 0.78rem;
+
+  color: var(--text-light);
+
+  text-transform: uppercase;
+
+  letter-spacing: 0.5px;
+}
+
+.detail-item strong {
+  color: var(--text);
+
+  font-size: 0.95rem;
+}
+
+/* ==========================================================
+   STATUS CHIP
+========================================================== */
+
+.status-chip {
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 8px 16px;
+
+  border-radius: 999px;
+
+  font-size: 0.78rem;
+
+  font-weight: 700;
+
+  letter-spacing: 0.4px;
+}
+
+.status-applied {
+  background: #dbeafe;
+
+  color: #2563eb;
+}
+
+.status-oa {
+  background: #ede9fe;
+
+  color: #6d28d9;
+}
+
+.status-interview {
+  background: #fef3c7;
+
+  color: #d97706;
+}
+
+.status-offer {
+  background: #dcfce7;
+
+  color: #15803d;
+}
+
+.status-rejected {
+  background: #fee2e2;
+
+  color: #dc2626;
+}
+
+/* ==========================================================
+   QUICK BUTTONS
+========================================================== */
+
+.quick-btn {
+  width: 100%;
+
+  padding: 14px 18px;
+
+  border: none;
+
+  border-radius: 16px;
+
+  background: #f8fafc;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 14px;
+
+  font-weight: 600;
+
+  transition: var(--transition);
+}
+
+.quick-btn:hover {
+  background: var(--primary);
+
+  color: #fff;
+
+  transform: translateX(5px);
+}
+
+.quick-btn i {
+  width: 20px;
+
+  text-align: center;
+}
+
+/* ==========================================================
+   MOTIVATION CARD
+========================================================== */
+
+.motivation-card {
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+
+  color: #fff;
+
+  border-radius: 24px;
+
+  padding: 30px;
+
+  position: relative;
+
+  overflow: hidden;
+
+  box-shadow: var(--shadow);
+}
+
+.motivation-card::after {
+  content: "";
+
+  position: absolute;
+
+  width: 220px;
+
+  height: 220px;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.08);
+
+  right: -80px;
+
+  bottom: -80px;
+}
+
+.motivation-card span {
+  display: inline-block;
+
+  margin-bottom: 14px;
+
+  font-size: 0.8rem;
+
+  text-transform: uppercase;
+
+  letter-spacing: 1px;
+
+  opacity: 0.85;
+}
+
+.motivation-card h3 {
+  color: #fff;
+
+  margin-bottom: 14px;
+
+  line-height: 1.4;
+}
+
+.motivation-card p {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* ==========================================================
+   MINI INFO CARD
+========================================================== */
+
+.info-card {
+  background: #fff;
+
+  border-radius: 20px;
+
+  padding: 24px;
+
+  border: 1px solid var(--border);
+
+  transition: var(--transition);
+}
+
+.info-card:hover {
+  transform: translateY(-4px);
+
+  box-shadow: var(--shadow);
+}
+
+/* ==========================================================
+   SEARCH & FILTERS
+========================================================== */
+
+.toolbar select {
+  min-width: 190px;
+
+  cursor: pointer;
+}
+
+.search-box input {
+  background: #fff;
+
+  border-radius: 14px;
+}
+
+/* ==========================================================
+   MODAL REFINEMENTS
+========================================================== */
+
+.modal-content {
+  position: relative;
+}
+
+.modal-content::before {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+
+  top: 0;
+
+  width: 100%;
+
+  height: 6px;
+
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+
+  border-radius: 24px 24px 0 0;
+}
+
+/* ==========================================================
+   FORM IMPROVEMENTS
+========================================================== */
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #94a3b8;
+}
+
+.form-group input:hover,
+.form-group textarea:hover,
+.form-group select:hover {
+  border-color: #cbd5e1;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  transform: translateY(-1px);
+}
+
+/* ==========================================================
+   INSIGHT CARD
+========================================================== */
+
+.insight-card {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+
+  color: #fff;
+
+  border-radius: 24px;
+
+  padding: 28px;
+
+  box-shadow: var(--shadow);
+}
+
+.insight-card h2 {
+  color: #fff;
+}
+
+.insight-list {
+  list-style: none;
+
+  margin-top: 20px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 16px;
+}
+
+.insight-list li {
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 12px;
+
+  color: #e2e8f0;
+}
+
+.insight-list li::before {
+  content: "✓";
+
+  color: #22c55e;
+
+  font-weight: 700;
+}
+
+/* ==========================================================
+   KPI / PERFORMANCE
+========================================================== */
+
+.performance-item {
+  text-align: center;
+}
+
+.performance-item span {
+  display: block;
+
+  margin-top: 8px;
+
+  color: var(--text-light);
+
+  font-size: 0.88rem;
+}
+
+/* ==========================================================
+   TIMELINE ENHANCEMENTS
+========================================================== */
+
+.timeline-item {
+  transition: var(--transition);
+}
+
+.timeline-item:hover {
+  transform: translateX(6px);
+}
+
+.timeline-item p {
+  margin-top: 4px;
+}
+
+/* ==========================================================
+   TOAST
+========================================================== */
+
+.toast {
+  position: fixed;
+
+  right: 24px;
+
+  top: 24px;
+
+  min-width: 320px;
+
+  background: #fff;
+
+  border-left: 5px solid var(--success);
+
+  border-radius: 18px;
+
+  padding: 18px 22px;
+
+  box-shadow: var(--shadow-hover);
+
+  animation: fadeUp 0.35s ease;
+
+  z-index: 2000;
+}
+
+.toast.error {
+  border-left-color: var(--danger);
+}
+
+.toast.warning {
+  border-left-color: var(--warning);
+}
+
+/* ==========================================================
+   LOADING SKELETON
+========================================================== */
+
+.skeleton {
+  position: relative;
+
+  overflow: hidden;
+
+  background: #e2e8f0;
+
+  border-radius: 12px;
+}
+
+.skeleton::after {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  transform: translateX(-100%);
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.6),
+    transparent
+  );
+
+  animation: skeletonLoading 1.4s infinite;
+}
+
+@keyframes skeletonLoading {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* ==========================================================
+   TOOLTIP
+========================================================== */
+
+.tooltip {
+  position: relative;
+}
+
+.tooltip:hover::after {
+  content: attr(data-tooltip);
+
+  position: absolute;
+
+  bottom: calc(100% + 10px);
+
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  background: #0f172a;
+
+  color: #fff;
+
+  padding: 8px 12px;
+
+  border-radius: 10px;
+
+  font-size: 0.75rem;
+
+  white-space: nowrap;
+
+  z-index: 100;
+}
+
+/* ==========================================================
+   NOTIFICATION BADGE
+========================================================== */
+
+.notification-badge {
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  min-width: 22px;
+
+  height: 22px;
+
+  padding: 0 6px;
+
+  border-radius: 999px;
+
+  background: var(--danger);
+
+  color: #fff;
+
+  font-size: 0.72rem;
+
+  font-weight: 700;
+}
+
+/* ==========================================================
+   CHIP
+========================================================== */
+
+.chip {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  padding: 8px 14px;
+
+  background: #f1f5f9;
+
+  border-radius: 999px;
+
+  font-size: 0.82rem;
+
+  font-weight: 600;
+}
+
+/* ==========================================================
+   DROPDOWN MENU
+========================================================== */
+
+.dropdown-menu {
+  background: #fff;
+
+  border: 1px solid var(--border);
+
+  border-radius: 18px;
+
+  box-shadow: var(--shadow);
+
+  overflow: hidden;
+}
+
+.dropdown-menu a {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  padding: 14px 18px;
+
+  transition: var(--transition);
+}
+
+.dropdown-menu a:hover {
+  background: #f8fafc;
+
+  color: var(--primary);
+}
+
+/* ==========================================================
+   TABLE HELPERS
+========================================================== */
+
+.table-responsive {
+  width: 100%;
+
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 16px;
+
+  text-align: left;
+
+  border-bottom: 1px solid var(--border);
+}
+
+th {
+  color: var(--text);
+
+  font-weight: 700;
+}
+
+tbody tr {
+  transition: var(--transition);
+}
+
+tbody tr:hover {
+  background: #f8fafc;
+}
+
+/* ==========================================================
+   DIVIDERS
+========================================================== */
+
+.divider {
+  width: 100%;
+
+  height: 1px;
+
+  background: var(--border);
+
+  margin: 22px 0;
+}
+
+/* ==========================================================
+   AVATAR
+========================================================== */
+
+.avatar {
+  width: 44px;
+
+  height: 44px;
+
+  border-radius: 50%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+
+  color: #fff;
+
+  font-weight: 700;
+}
+
+/* ==========================================================
+   GLASS EFFECT
+========================================================== */
+
+.glass {
+  background: rgba(255, 255, 255, 0.65);
+
+  backdrop-filter: blur(16px);
+
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+/* ==========================================================
+   HOVER LIFT
+========================================================== */
+
+.hover-lift {
+  transition: var(--transition);
+}
+
+.hover-lift:hover {
+  transform: translateY(-6px);
+
+  box-shadow: var(--shadow-hover);
+}

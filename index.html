@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>CareerFlow AI | Placement Operating System</title>
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="css/style.css" />
+
+    <link rel="stylesheet" href="css/layout.css" />
+
+    <link rel="stylesheet" href="css/components.css" />
+
+    <link rel="stylesheet" href="css/dashboard.css" />
+
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="css/analytics.css" />
+    <link rel="stylesheet" href="css/applications.css" />
+  </head>
+
+  <body>
+    <div class="app-container">
+      <!-- ================= SIDEBAR ================= -->
+
+      <aside class="sidebar">
+        <div class="logo">
+          <div class="logo-icon">CF</div>
+
+          <div>
+            <h2>CareerFlow AI</h2>
+
+            <span>Placement Operating System</span>
+          </div>
+        </div>
+
+        <nav class="sidebar-nav">
+          <a href="index.html" class="active">
+            <i class="fa-solid fa-house"></i>
+
+            <span>Dashboard</span>
+          </a>
+
+          <a href="applications.html">
+            <i class="fa-solid fa-briefcase"></i>
+
+            <span>Applications</span>
+          </a>
+
+          <a href="analytics.html">
+            <i class="fa-solid fa-chart-line"></i>
+
+            <span>Analytics</span>
+          </a>
+        </nav>
+
+        <div class="sidebar-footer">
+          <div class="goal-card">
+            <h4>Placement Goal</h4>
+
+            <div class="progress-bar">
+              <div class="progress-fill" id="sidebarProgress"></div>
+            </div>
+
+            <p>
+              <span id="sidebarProgressText"> 0% </span>
+
+              Completed
+            </p>
+          </div>
+        </div>
+      </aside>
+
+      <!-- ================= MAIN ================= -->
+
+      <main class="main-content">
+        <!-- Top Bar -->
+
+        <header class="topbar">
+          <div>
+            <span class="page-label"> Dashboard </span>
+
+            <h1>Welcome Back 👋</h1>
+
+            <p>
+              Track every application, prepare smarter, and achieve your dream
+              offer.
+            </p>
+          </div>
+
+          <button
+            class="primary-btn"
+            onclick="window.location.href = 'applications.html'"
+          >
+            <i class="fa-solid fa-plus"></i>
+
+            Add Application
+          </button>
+        </header>
+
+        <!-- Hero -->
+
+        <section class="hero-card">
+          <div class="hero-left">
+            <span class="hero-tag"> PERSONAL PLACEMENT OS </span>
+
+            <h2>Your journey from application to offer starts here.</h2>
+
+            <p>
+              Keep every application, interview, assessment, deadline and offer
+              organized in one place.
+            </p>
+
+            <div class="hero-buttons">
+              <button
+                class="primary-btn"
+                onclick="window.location.href = 'applications.html'"
+              >
+                <i class="fa-solid fa-plus"></i>
+
+                Add Application
+              </button>
+
+              <a href="analytics.html" class="secondary-btn">
+                View Analytics
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-right">
+            <div class="hero-progress-card">
+              <span> Placement Progress </span>
+
+              <h2 id="overallProgress">0%</h2>
+
+              <div class="progress-bar large">
+                <div id="overallProgressBar" class="progress-fill"></div>
+              </div>
+
+              <p>Keep applying consistently.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Stats -->
+
+        <section id="statsContainer" class="stats-grid">
+          <!-- JS -->
+        </section>
+
+        <!-- Main Grid -->
+
+        <section class="dashboard-grid">
+          <!-- LEFT -->
+
+          <div class="left-column">
+            <div class="section-title">
+              <h2>Recent Applications</h2>
+
+              <a href="applications.html"> View All </a>
+            </div>
+
+            <div id="recentApplications" class="recent-grid"></div>
+
+            <div class="section-title">
+              <h2>Weekly Activity</h2>
+            </div>
+
+            <div class="activity-card">
+              <div class="activity-item">
+                <div class="activity-icon blue">
+                  <i class="fa-solid fa-paper-plane"></i>
+                </div>
+
+                <div>
+                  <h4>Applications Sent</h4>
+
+                  <span id="weeklyApplications"> 0 </span>
+                </div>
+              </div>
+
+              <div class="activity-item">
+                <div class="activity-icon green">
+                  <i class="fa-solid fa-user-check"></i>
+                </div>
+
+                <div>
+                  <h4>Interviews Scheduled</h4>
+
+                  <span id="weeklyInterviews"> 0 </span>
+                </div>
+              </div>
+
+              <div class="activity-item">
+                <div class="activity-icon orange">
+                  <i class="fa-solid fa-trophy"></i>
+                </div>
+
+                <div>
+                  <h4>Offers Received</h4>
+
+                  <span id="weeklyOffers"> 0 </span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT -->
+
+          <aside class="right-column">
+            <div class="quick-card">
+              <h3>Quick Actions</h3>
+              <button
+                class="quick-btn"
+                onclick="comingSoon('Resume Management')"
+              >
+                <i class="fa-solid fa-file"></i>
+                Resume
+              </button>
+
+              <button
+                class="quick-btn"
+                onclick="comingSoon('LinkedIn Integration')"
+              >
+                <i class="fa-brands fa-linkedin"></i>
+                LinkedIn
+              </button>
+
+              <button
+                class="quick-btn"
+                onclick="window.location.href = 'applications.html'"
+              >
+                <i class="fa-solid fa-briefcase"></i>
+                Applications
+              </button>
+
+              <button
+                class="quick-btn"
+                onclick="window.location.href = 'analytics.html'"
+              >
+                <i class="fa-solid fa-chart-column"></i>
+                Analytics
+              </button>
+            </div>
+
+            <div class="motivation-card">
+              <span> Daily Motivation </span>
+
+              <h3>Consistency beats intensity.</h3>
+
+              <p>
+                Every application increases your probability of receiving
+                interviews.
+              </p>
+            </div>
+
+            <div class="interview-card">
+              <div class="section-title">
+                <h3>Upcoming Interviews</h3>
+              </div>
+
+              <div id="upcomingInterviews">
+                <div class="empty-mini">
+                  <i class="fa-solid fa-calendar-days"></i>
+
+                  <p>No interviews scheduled yet.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="timeline-card">
+              <div class="section-title">
+                <h3>Placement Journey</h3>
+              </div>
+
+              <div class="timeline">
+                <div class="timeline-item completed">
+                  <div class="timeline-dot"></div>
+
+                  <div>
+                    <h4>Build Resume</h4>
+
+                    <p>Prepare an ATS-friendly resume.</p>
+                  </div>
+                </div>
+
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+
+                  <div>
+                    <h4>Apply to Companies</h4>
+
+                    <p>Track all your applications here.</p>
+                  </div>
+                </div>
+
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+
+                  <div>
+                    <h4>Online Assessments</h4>
+
+                    <p>Practice aptitude and coding rounds.</p>
+                  </div>
+                </div>
+
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+
+                  <div>
+                    <h4>Interviews</h4>
+
+                    <p>Prepare for technical and HR rounds.</p>
+                  </div>
+                </div>
+
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+
+                  <div>
+                    <h4>Dream Offer</h4>
+
+                    <p>Celebrate your placement success.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </section>
+      </main>
+    </div>
+
+    <!-- ================= MODAL ================= -->
+
+    <div id="applicationModal" class="modal hidden">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2>Add New Application</h2>
+
+          <button id="closeModal" class="icon-btn">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <form id="applicationForm">
+          <div class="form-grid">
+            <div class="form-group">
+              <label> Company </label>
+
+              <input type="text" name="company" placeholder="Google" required />
+            </div>
+
+            <div class="form-group">
+              <label> Role </label>
+
+              <input
+                type="text"
+                name="role"
+                placeholder="Software Engineer Intern"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label> Location </label>
+
+              <input type="text" name="location" placeholder="Bangalore" />
+            </div>
+
+            <div class="form-group">
+              <label> Package (LPA) </label>
+
+              <input type="number" name="package" min="0" />
+            </div>
+
+            <div class="form-group">
+              <label> Deadline </label>
+
+              <input type="date" name="deadline" />
+            </div>
+
+            <div class="form-group">
+              <label> Status </label>
+
+              <select name="status">
+                <option value="Applied">Applied</option>
+
+                <option value="OA">Online Assessment</option>
+
+                <option value="Interview">Interview</option>
+
+                <option value="Offer">Offer</option>
+
+                <option value="Rejected">Rejected</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label> Notes </label>
+
+            <textarea
+              name="notes"
+              rows="4"
+              placeholder="Add any important notes here..."
+            ></textarea>
+          </div>
+
+          <div class="modal-actions">
+            <button type="button" id="cancelBtn" class="secondary-btn">
+              Cancel
+            </button>
+
+            <button type="submit" class="primary-btn">Save Application</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <script src="js/storage.js"></script>
+
+    <script src="js/utils.js"></script>
+
+    <script src="js/applications.js"></script>
+
+    <script src="js/dashboard.js"></script>
+    <script src="js/analytics.js"></script>
+  </body>
+</html>

@@ -1,0 +1,703 @@
+/* ==========================================================
+   CAREERFLOW AI
+   ANALYTICS PAGE
+========================================================== */
+
+/* ==========================================================
+   ANALYTICS HEADER
+========================================================== */
+
+.analytics-header {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  gap: 24px;
+
+  margin-bottom: 34px;
+
+  flex-wrap: wrap;
+}
+
+.analytics-header h1 {
+  margin-bottom: 10px;
+}
+
+.analytics-header p {
+  max-width: 640px;
+}
+
+/* ==========================================================
+   KPI GRID
+========================================================== */
+
+.kpi-grid {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 24px;
+
+  margin-bottom: 34px;
+}
+
+.kpi-card {
+  background: #fff;
+
+  border-radius: 24px;
+
+  padding: 28px;
+
+  box-shadow: var(--shadow);
+
+  transition: var(--transition);
+
+  position: relative;
+
+  overflow: hidden;
+}
+
+.kpi-card::before {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+
+  top: 0;
+
+  width: 100%;
+
+  height: 5px;
+
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+}
+
+.kpi-card:hover {
+  transform: translateY(-6px);
+
+  box-shadow: var(--shadow-hover);
+}
+
+.kpi-icon {
+  width: 58px;
+
+  height: 58px;
+
+  border-radius: 18px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  margin-bottom: 18px;
+
+  color: #fff;
+
+  font-size: 1.25rem;
+}
+
+.kpi-icon.blue {
+  background: #2563eb;
+}
+
+.kpi-icon.green {
+  background: #22c55e;
+}
+
+.kpi-icon.orange {
+  background: #f59e0b;
+}
+
+.kpi-icon.purple {
+  background: #7c3aed;
+}
+
+.kpi-card h2 {
+  font-size: 2.2rem;
+
+  margin-bottom: 6px;
+}
+
+.kpi-card span {
+  color: var(--text-light);
+
+  font-size: 0.9rem;
+}
+
+/* ==========================================================
+   CHART GRID
+========================================================== */
+
+.chart-grid {
+  display: grid;
+
+  grid-template-columns: 2fr 1fr;
+
+  gap: 28px;
+
+  margin-bottom: 32px;
+}
+
+.chart-panel {
+  background: #fff;
+
+  border-radius: 24px;
+
+  padding: 28px;
+
+  box-shadow: var(--shadow);
+}
+
+.chart-header {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 24px;
+}
+
+.chart-header h3 {
+  margin: 0;
+}
+
+.chart-header select {
+  width: 180px;
+}
+
+/* ==========================================================
+   CHART AREA
+========================================================== */
+
+.chart-container {
+  position: relative;
+
+  width: 100%;
+
+  min-height: 360px;
+}
+
+.chart-container canvas {
+  width: 100% !important;
+
+  height: 360px !important;
+}
+
+/* ==========================================================
+   SUMMARY GRID
+========================================================== */
+
+.summary-grid {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 28px;
+
+  margin-bottom: 34px;
+}
+
+.summary-card {
+  background: #fff;
+
+  border-radius: 24px;
+
+  padding: 28px;
+
+  box-shadow: var(--shadow);
+}
+
+.summary-card h3 {
+  margin-bottom: 18px;
+}
+
+/* ==========================================================
+   PERFORMANCE BARS
+========================================================== */
+
+.performance-list {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 22px;
+}
+
+.performance-row {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 10px;
+}
+
+.performance-row .top {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+}
+
+.performance-row strong {
+  color: var(--text);
+}
+
+.performance-row span {
+  color: var(--text-light);
+
+  font-size: 0.88rem;
+}
+
+/* ==========================================================
+   INSIGHTS
+========================================================== */
+
+.insights-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 24px;
+}
+
+.insight-box {
+  background: #fff;
+
+  border-radius: 22px;
+
+  padding: 26px;
+
+  box-shadow: var(--shadow);
+
+  transition: var(--transition);
+}
+
+.insight-box:hover {
+  transform: translateY(-5px);
+
+  box-shadow: var(--shadow-hover);
+}
+
+.insight-box i {
+  width: 56px;
+
+  height: 56px;
+
+  border-radius: 16px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  background: #eff6ff;
+
+  color: var(--primary);
+
+  font-size: 1.2rem;
+
+  margin-bottom: 18px;
+}
+
+.insight-box h4 {
+  margin-bottom: 10px;
+}
+
+/* ==========================================================
+   COMPANY DISTRIBUTION
+========================================================== */
+
+.company-stats {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 18px;
+}
+
+.company-row {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 18px;
+
+  padding: 16px 0;
+
+  border-bottom: 1px solid var(--border);
+}
+
+.company-row:last-child {
+  border-bottom: none;
+}
+
+.company-info {
+  display: flex;
+
+  align-items: center;
+
+  gap: 14px;
+}
+
+.company-logo {
+  width: 48px;
+
+  height: 48px;
+
+  border-radius: 14px;
+
+  background: #eff6ff;
+
+  color: var(--primary);
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-weight: 700;
+}
+
+.company-meta h4 {
+  margin-bottom: 4px;
+}
+
+.company-meta span {
+  color: var(--text-light);
+
+  font-size: 0.85rem;
+}
+
+/* ==========================================================
+   TIMELINE ANALYTICS
+========================================================== */
+
+.analytics-timeline {
+  background: #fff;
+
+  border-radius: 24px;
+
+  padding: 28px;
+
+  box-shadow: var(--shadow);
+}
+
+.analytics-timeline .timeline {
+  margin-top: 20px;
+}
+
+/* ==========================================================
+   CIRCULAR PROGRESS
+========================================================== */
+
+.progress-circle-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 24px;
+
+  margin-top: 30px;
+}
+
+.progress-circle {
+  background: #fff;
+
+  border-radius: 22px;
+
+  padding: 24px;
+
+  text-align: center;
+
+  box-shadow: var(--shadow);
+}
+
+.circle-value {
+  width: 120px;
+
+  height: 120px;
+
+  border-radius: 50%;
+
+  margin: 0 auto 18px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-size: 1.8rem;
+
+  font-weight: 700;
+
+  color: var(--primary);
+
+  border: 10px solid #dbeafe;
+}
+
+.progress-circle h4 {
+  margin-bottom: 8px;
+}
+
+/* ==========================================================
+   RECOMMENDATIONS
+========================================================== */
+
+.recommendation-panel {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+
+  color: #fff;
+
+  border-radius: 24px;
+
+  padding: 30px;
+
+  box-shadow: var(--shadow);
+}
+
+.recommendation-panel h3 {
+  color: #fff;
+
+  margin-bottom: 20px;
+}
+
+.recommendation-list {
+  list-style: none;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 18px;
+}
+
+.recommendation-list li {
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 12px;
+
+  color: #e2e8f0;
+}
+
+.recommendation-list li i {
+  color: #22c55e;
+
+  margin-top: 2px;
+}
+
+/* ==========================================================
+   ACHIEVEMENT METRICS
+========================================================== */
+
+.metrics-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 24px;
+
+  margin-top: 34px;
+}
+
+.metric-card {
+  background: #fff;
+
+  border-radius: 22px;
+
+  padding: 26px;
+
+  text-align: center;
+
+  box-shadow: var(--shadow);
+
+  transition: var(--transition);
+}
+
+.metric-card:hover {
+  transform: translateY(-5px);
+
+  box-shadow: var(--shadow-hover);
+}
+
+.metric-value {
+  font-size: 2.5rem;
+
+  font-weight: 800;
+
+  color: var(--primary);
+
+  margin-bottom: 10px;
+}
+
+.metric-label {
+  color: var(--text-light);
+
+  font-size: 0.9rem;
+}
+
+/* ==========================================================
+   ANALYTICS EMPTY STATE
+========================================================== */
+
+.analytics-empty {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  text-align: center;
+
+  background: #fff;
+
+  border-radius: 24px;
+
+  padding: 80px 30px;
+
+  box-shadow: var(--shadow);
+}
+
+.analytics-empty i {
+  font-size: 4rem;
+
+  color: var(--primary);
+
+  margin-bottom: 24px;
+}
+
+.analytics-empty h2 {
+  margin-bottom: 12px;
+}
+
+.analytics-empty p {
+  max-width: 520px;
+
+  margin-bottom: 28px;
+}
+
+/* ==========================================================
+   ANALYTICS ANIMATIONS
+========================================================== */
+
+.kpi-card,
+.chart-panel,
+.summary-card,
+.insight-box,
+.metric-card,
+.progress-circle,
+.analytics-timeline,
+.recommendation-panel {
+  animation: fadeUp 0.5s ease both;
+}
+
+.kpi-card:nth-child(2) {
+  animation-delay: 0.05s;
+}
+
+.kpi-card:nth-child(3) {
+  animation-delay: 0.1s;
+}
+
+.kpi-card:nth-child(4) {
+  animation-delay: 0.15s;
+}
+
+.insight-box:nth-child(2) {
+  animation-delay: 0.05s;
+}
+
+.insight-box:nth-child(3) {
+  animation-delay: 0.1s;
+}
+
+/* ==========================================================
+   HIGHLIGHT BLOCK
+========================================================== */
+
+.highlight-card {
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+
+  color: #fff;
+
+  border-radius: 24px;
+
+  padding: 30px;
+
+  position: relative;
+
+  overflow: hidden;
+}
+
+.highlight-card::after {
+  content: "";
+
+  position: absolute;
+
+  width: 220px;
+
+  height: 220px;
+
+  border-radius: 50%;
+
+  right: -70px;
+
+  bottom: -70px;
+
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.highlight-card h2 {
+  color: #fff;
+
+  margin-bottom: 14px;
+}
+
+.highlight-card p {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* ==========================================================
+   HELPERS
+========================================================== */
+
+.analytics-note {
+  padding: 16px 18px;
+
+  border-radius: 14px;
+
+  background: #eff6ff;
+
+  color: var(--primary);
+
+  font-weight: 600;
+
+  margin-top: 20px;
+}
+
+.analytics-success {
+  color: var(--success);
+}
+
+.analytics-warning {
+  color: var(--warning);
+}
+
+.analytics-danger {
+  color: var(--danger);
+}

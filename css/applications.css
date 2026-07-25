@@ -1,0 +1,654 @@
+/* ==========================================================
+   CAREERFLOW AI
+   APPLICATIONS PAGE
+========================================================== */
+
+/* ==========================================================
+   PAGE HEADER
+========================================================== */
+
+.page-header {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  gap: 24px;
+
+  margin-bottom: 32px;
+
+  flex-wrap: wrap;
+}
+
+.page-header .header-content h1 {
+  margin-bottom: 10px;
+}
+
+.page-header .header-content p {
+  max-width: 620px;
+}
+
+/* ==========================================================
+   TOOLBAR
+========================================================== */
+
+.toolbar {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  gap: 18px;
+
+  flex-wrap: wrap;
+
+  margin-bottom: 30px;
+}
+
+.toolbar-left {
+  display: flex;
+
+  gap: 16px;
+
+  align-items: center;
+
+  flex-wrap: wrap;
+}
+
+.toolbar-right {
+  display: flex;
+
+  gap: 14px;
+
+  align-items: center;
+
+  flex-wrap: wrap;
+}
+
+/* ==========================================================
+   SEARCH
+========================================================== */
+
+.search-box {
+  position: relative;
+
+  min-width: 320px;
+}
+
+.search-box input {
+  width: 100%;
+
+  padding: 15px 18px 15px 50px;
+
+  border: 1px solid var(--border);
+
+  border-radius: 16px;
+
+  background: #fff;
+}
+
+.search-box i {
+  position: absolute;
+
+  left: 18px;
+
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  color: var(--text-light);
+}
+
+/* ==========================================================
+   FILTER CHIPS
+========================================================== */
+
+.filter-group {
+  display: flex;
+
+  gap: 12px;
+
+  flex-wrap: wrap;
+}
+
+.filter-chip {
+  padding: 10px 18px;
+
+  border-radius: 999px;
+
+  border: 1px solid var(--border);
+
+  background: #fff;
+
+  color: var(--text);
+
+  font-size: 0.88rem;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: var(--transition);
+}
+
+.filter-chip:hover {
+  border-color: var(--primary);
+
+  color: var(--primary);
+}
+
+.filter-chip.active {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+
+  border-color: transparent;
+
+  color: #fff;
+}
+
+/* ==========================================================
+   APPLICATION GRID
+========================================================== */
+
+.application-grid {
+  display: grid;
+
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+
+  gap: 28px;
+}
+
+/* ==========================================================
+   APPLICATION CARD
+========================================================== */
+
+.application-card {
+  position: relative;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 22px;
+}
+
+.application-card:hover {
+  transform: translateY(-8px);
+}
+
+.application-top {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: flex-start;
+
+  gap: 18px;
+}
+
+.company {
+  display: flex;
+
+  gap: 16px;
+
+  align-items: center;
+}
+
+.company-icon {
+  width: 60px;
+
+  height: 60px;
+
+  border-radius: 18px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  background: #eff6ff;
+
+  color: var(--primary);
+
+  font-size: 1.4rem;
+
+  font-weight: 700;
+}
+
+.company h3 {
+  margin-bottom: 5px;
+}
+
+.company span {
+  color: var(--text-light);
+
+  font-size: 0.88rem;
+}
+
+/* ==========================================================
+   CARD DETAILS
+========================================================== */
+
+.card-details {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 18px;
+}
+
+.detail {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 5px;
+}
+
+.detail label {
+  color: var(--text-light);
+
+  font-size: 0.75rem;
+
+  text-transform: uppercase;
+
+  letter-spacing: 0.5px;
+}
+
+.detail strong {
+  color: var(--text);
+}
+
+/* ==========================================================
+   STATUS RIBBON
+========================================================== */
+
+.ribbon {
+  position: absolute;
+
+  top: 20px;
+
+  right: -42px;
+
+  transform: rotate(45deg);
+
+  width: 160px;
+
+  text-align: center;
+
+  padding: 8px 0;
+
+  font-size: 0.72rem;
+
+  font-weight: 700;
+
+  color: #fff;
+}
+
+.ribbon.applied {
+  background: #2563eb;
+}
+
+.ribbon.oa {
+  background: #7c3aed;
+}
+
+.ribbon.interview {
+  background: #f59e0b;
+}
+
+.ribbon.offer {
+  background: #16a34a;
+}
+
+.ribbon.rejected {
+  background: #dc2626;
+}
+
+/* ==========================================================
+   CARD FOOTER
+========================================================== */
+
+.card-footer {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  gap: 16px;
+
+  padding-top: 18px;
+
+  border-top: 1px solid var(--border);
+}
+
+.package {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 4px;
+}
+
+.package label {
+  font-size: 0.75rem;
+
+  color: var(--text-light);
+
+  text-transform: uppercase;
+
+  letter-spacing: 0.5px;
+}
+
+.package strong {
+  font-size: 1.15rem;
+
+  color: var(--success);
+}
+
+/* ==========================================================
+   ACTION BUTTONS
+========================================================== */
+
+.card-actions {
+  display: flex;
+
+  gap: 12px;
+}
+
+.card-actions button {
+  width: 42px;
+
+  height: 42px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: #f8fafc;
+
+  color: var(--text-light);
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  transition: var(--transition);
+}
+
+.card-actions button:hover {
+  background: var(--primary);
+
+  color: #fff;
+
+  transform: translateY(-2px);
+}
+
+/* ==========================================================
+   NOTES
+========================================================== */
+
+.application-notes {
+  margin-top: 10px;
+
+  padding: 16px;
+
+  border-radius: 16px;
+
+  background: #f8fafc;
+
+  border-left: 4px solid var(--primary);
+}
+
+.application-notes h4 {
+  margin-bottom: 8px;
+
+  font-size: 0.9rem;
+}
+
+.application-notes p {
+  font-size: 0.9rem;
+
+  line-height: 1.6;
+}
+
+/* ==========================================================
+   EMPTY STATE
+========================================================== */
+
+.application-empty {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  text-align: center;
+
+  padding: 80px 30px;
+
+  background: #fff;
+
+  border-radius: 24px;
+
+  box-shadow: var(--shadow);
+}
+
+.application-empty i {
+  font-size: 4rem;
+
+  color: var(--primary);
+
+  margin-bottom: 24px;
+}
+
+.application-empty h2 {
+  margin-bottom: 12px;
+}
+
+.application-empty p {
+  max-width: 520px;
+
+  margin-bottom: 28px;
+}
+
+/* ==========================================================
+   MODAL
+========================================================== */
+
+.application-modal .modal-content {
+  max-width: 820px;
+}
+
+.application-modal .form-grid {
+  margin-top: 24px;
+}
+
+.application-modal textarea {
+  min-height: 140px;
+}
+
+.application-modal .modal-actions {
+  margin-top: 30px;
+}
+
+/* ==========================================================
+   PAGINATION
+========================================================== */
+
+.pagination {
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  gap: 12px;
+
+  margin-top: 40px;
+}
+
+.page-btn {
+  width: 42px;
+
+  height: 42px;
+
+  border-radius: 12px;
+
+  border: 1px solid var(--border);
+
+  background: #fff;
+
+  color: var(--text);
+
+  font-weight: 600;
+
+  transition: var(--transition);
+}
+
+.page-btn:hover {
+  border-color: var(--primary);
+
+  color: var(--primary);
+}
+
+.page-btn.active {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+
+  color: #fff;
+
+  border-color: transparent;
+}
+
+/* ==========================================================
+   FILTER SUMMARY
+========================================================== */
+
+.filter-summary {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin: 24px 0;
+
+  color: var(--text-light);
+
+  font-size: 0.9rem;
+}
+
+.filter-summary strong {
+  color: var(--primary);
+}
+
+/* ==========================================================
+   CARD HOVER EFFECTS
+========================================================== */
+
+.application-card {
+  overflow: hidden;
+}
+
+.application-card::after {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.03), transparent);
+
+  opacity: 0;
+
+  transition: var(--transition);
+
+  pointer-events: none;
+}
+
+.application-card:hover::after {
+  opacity: 1;
+}
+
+/* ==========================================================
+   TAGS
+========================================================== */
+
+.tags {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 10px;
+}
+
+.tag {
+  padding: 7px 14px;
+
+  border-radius: 999px;
+
+  background: #eef2ff;
+
+  color: #4338ca;
+
+  font-size: 0.75rem;
+
+  font-weight: 600;
+}
+
+/* ==========================================================
+   APPLICATION ANIMATIONS
+========================================================== */
+
+.application-card {
+  animation: fadeUp 0.45s ease both;
+}
+
+.application-card:nth-child(2) {
+  animation-delay: 0.05s;
+}
+
+.application-card:nth-child(3) {
+  animation-delay: 0.1s;
+}
+
+.application-card:nth-child(4) {
+  animation-delay: 0.15s;
+}
+
+.application-card:nth-child(5) {
+  animation-delay: 0.2s;
+}
+
+.application-card:nth-child(6) {
+  animation-delay: 0.25s;
+}
+
+/* ==========================================================
+   HELPERS
+========================================================== */
+
+.highlight {
+  color: var(--primary);
+
+  font-weight: 700;
+}
+
+.success-text {
+  color: var(--success);
+}
+
+.warning-text {
+  color: var(--warning);
+}
+
+.danger-text {
+  color: var(--danger);
+}

@@ -1,0 +1,730 @@
+/* ==========================================================
+   CAREERFLOW AI
+   LAYOUT
+========================================================== */
+
+/* ==========================================================
+   APP CONTAINER
+========================================================== */
+
+.app-container {
+  display: grid;
+
+  grid-template-columns: 290px 1fr;
+
+  min-height: 100vh;
+
+  background: var(--background);
+}
+
+/* ==========================================================
+   SIDEBAR
+========================================================== */
+
+.sidebar {
+  position: sticky;
+
+  top: 0;
+
+  height: 100vh;
+
+  background: var(--sidebar);
+
+  color: #fff;
+
+  display: flex;
+
+  flex-direction: column;
+
+  /* justify-content: flex-start; */
+
+  padding: 28px;
+
+  overflow-y: auto;
+}
+
+.sidebar-footer {
+    margin-top: auto;
+    padding-top: 30px;
+}
+
+.logo {
+  display: flex;
+
+  align-items: center;
+
+  gap: 16px;
+
+  margin-bottom: 42px;
+}
+
+.logo-icon {
+  width: 60px;
+
+  height: 60px;
+
+  border-radius: 18px;
+
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-size: 1.35rem;
+
+  font-weight: 800;
+
+  color: #fff;
+
+  box-shadow: 0 12px 30px rgba(37, 99, 235, 0.35);
+}
+
+.logo h2 {
+  color: #fff;
+
+  font-size: 1.3rem;
+
+  margin-bottom: 4px;
+}
+
+.logo span {
+  color: #94a3b8;
+
+  font-size: 0.82rem;
+}
+
+/* ==========================================================
+   SIDEBAR NAVIGATION
+========================================================== */
+
+.sidebar-nav {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 12px;
+}
+
+.sidebar-nav a {
+  display: flex;
+
+  align-items: center;
+
+  gap: 16px;
+
+  padding: 15px 18px;
+
+  border-radius: 16px;
+
+  color: #cbd5e1;
+
+  transition: var(--transition);
+
+  font-weight: 600;
+}
+
+.sidebar-nav a i {
+  width: 22px;
+
+  text-align: center;
+
+  font-size: 1rem;
+}
+
+.sidebar-nav a:hover {
+  background: var(--sidebar-hover);
+
+  color: #fff;
+
+  transform: translateX(5px);
+}
+
+.sidebar-nav a.active {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+
+  color: #fff;
+
+  box-shadow: 0 10px 28px rgba(37, 99, 235, 0.35);
+}
+
+/* ==========================================================
+   SIDEBAR FOOTER
+========================================================== */
+
+.sidebar-footer {
+  margin-top: auto;
+  padding-top: 30px;
+}
+
+.goal-card {
+  background: rgba(255, 255, 255, 0.05);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  border-radius: 22px;
+
+  padding: 22px;
+
+  backdrop-filter: blur(12px);
+}
+
+.goal-card h4 {
+  color: #fff;
+
+  margin-bottom: 18px;
+}
+
+.goal-card p {
+  color: #cbd5e1;
+
+  margin-top: 14px;
+
+  font-size: 0.9rem;
+}
+
+/* ==========================================================
+   MAIN CONTENT
+========================================================== */
+
+.main-content {
+  padding: 40px;
+
+  overflow-x: hidden;
+}
+
+/* ==========================================================
+   TOPBAR
+========================================================== */
+
+.topbar {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  gap: 30px;
+
+  margin-bottom: 35px;
+}
+
+.topbar h1 {
+  margin: 10px 0;
+}
+
+.topbar p {
+  max-width: 650px;
+}
+
+/* ==========================================================
+   STATS GRID
+========================================================== */
+
+.stats-grid {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 24px;
+
+  margin-bottom: 36px;
+}
+
+.mini-stat {
+  background: #fff;
+
+  border-radius: 24px;
+
+  padding: 28px;
+
+  box-shadow: var(--shadow);
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 20px;
+
+  transition: var(--transition);
+}
+
+.mini-stat:hover {
+  transform: translateY(-6px);
+
+  box-shadow: var(--shadow-hover);
+}
+
+.mini-icon {
+  width: 60px;
+
+  height: 60px;
+
+  border-radius: 18px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-size: 1.3rem;
+
+  color: #fff;
+}
+
+.mini-icon.blue {
+  background: #2563eb;
+}
+
+.mini-icon.green {
+  background: #22c55e;
+}
+
+.mini-icon.orange {
+  background: #f59e0b;
+}
+
+.mini-icon.purple {
+  background: #6366f1;
+}
+
+.mini-stat h3 {
+  font-size: 2rem;
+
+  margin-bottom: 4px;
+}
+
+.mini-stat span {
+  color: var(--text-light);
+
+  font-size: 0.92rem;
+}
+
+/* ==========================================================
+   DASHBOARD GRID
+========================================================== */
+
+.dashboard-grid {
+  display: grid;
+
+  grid-template-columns: 2fr 1fr;
+
+  gap: 30px;
+
+  align-items: start;
+}
+
+.left-column {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 30px;
+}
+
+.right-column {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 30px;
+}
+
+/* ==========================================================
+   RECENT APPLICATIONS
+========================================================== */
+
+.recent-grid {
+  display: grid;
+
+  gap: 20px;
+}
+
+/* ==========================================================
+   QUICK CARDS
+========================================================== */
+
+.quick-card,
+.interview-card,
+.timeline-card,
+.performance-card,
+.chart-card {
+  background: #fff;
+
+  border-radius: 24px;
+
+  padding: 28px;
+
+  box-shadow: var(--shadow);
+
+  transition: var(--transition);
+}
+
+.quick-card:hover,
+.interview-card:hover,
+.timeline-card:hover,
+.performance-card:hover,
+.chart-card:hover {
+  transform: translateY(-5px);
+
+  box-shadow: var(--shadow-hover);
+}
+
+.quick-card {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 14px;
+}
+
+/* ==========================================================
+   APPLICATION GRID
+========================================================== */
+
+.application-grid {
+  display: grid;
+
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+
+  gap: 26px;
+
+  margin-top: 30px;
+}
+
+/* ==========================================================
+   TOOLBAR
+========================================================== */
+
+.toolbar {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 18px;
+
+  margin: 30px 0;
+
+  flex-wrap: wrap;
+}
+
+.search-box {
+  flex: 1;
+
+  min-width: 260px;
+
+  position: relative;
+}
+
+.search-box i {
+  position: absolute;
+
+  left: 18px;
+
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  color: var(--text-light);
+}
+
+.search-box input {
+  padding-left: 50px;
+}
+
+/* ==========================================================
+   ANALYTICS GRID
+========================================================== */
+
+.analytics-grid {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 28px;
+
+  margin-top: 30px;
+}
+
+.chart-card.large {
+  grid-column: span 2;
+}
+
+.analytics-bottom {
+  display: grid;
+
+  grid-template-columns: 1.4fr 1fr;
+
+  gap: 30px;
+
+  margin-top: 35px;
+}
+
+/* ==========================================================
+   CANVAS
+========================================================== */
+
+.chart-card canvas {
+  width: 100% !important;
+
+  height: 340px !important;
+}
+
+/* ==========================================================
+   PERFORMANCE GRID
+========================================================== */
+
+.performance-grid {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 22px;
+
+  margin-top: 24px;
+}
+
+.performance-item {
+  background: #f8fafc;
+
+  border: 1px solid var(--border);
+
+  border-radius: 18px;
+
+  padding: 22px;
+
+  transition: var(--transition);
+}
+
+.performance-item:hover {
+  border-color: var(--primary);
+
+  transform: translateY(-3px);
+}
+
+.performance-item h3 {
+  color: var(--primary);
+
+  margin-bottom: 8px;
+}
+
+/* ==========================================================
+   TIMELINE
+========================================================== */
+
+.timeline {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 24px;
+
+  position: relative;
+}
+
+.timeline::before {
+  content: "";
+
+  position: absolute;
+
+  left: 13px;
+
+  top: 0;
+
+  bottom: 0;
+
+  width: 2px;
+
+  background: #e2e8f0;
+}
+
+.timeline-item {
+  display: flex;
+
+  gap: 18px;
+
+  position: relative;
+}
+
+.timeline-dot {
+  width: 28px;
+
+  height: 28px;
+
+  border-radius: 50%;
+
+  background: #fff;
+
+  border: 5px solid var(--primary);
+
+  z-index: 2;
+
+  flex-shrink: 0;
+}
+
+.timeline-item.completed .timeline-dot {
+  background: var(--primary);
+}
+
+.timeline-item h4 {
+  margin-bottom: 5px;
+}
+
+/* ==========================================================
+   ACTIVITY
+========================================================== */
+
+.activity-card {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 18px;
+
+  background: #fff;
+
+  border-radius: 24px;
+
+  padding: 26px;
+
+  box-shadow: var(--shadow);
+}
+
+.activity-item {
+  display: flex;
+
+  align-items: center;
+
+  gap: 18px;
+}
+
+.activity-icon {
+  width: 54px;
+
+  height: 54px;
+
+  border-radius: 16px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  color: #fff;
+
+  font-size: 1.1rem;
+}
+
+.activity-icon.blue {
+  background: #2563eb;
+}
+
+.activity-icon.green {
+  background: #22c55e;
+}
+
+.activity-icon.orange {
+  background: #f59e0b;
+}
+
+/* ==========================================================
+   EMPTY MINI
+========================================================== */
+
+.empty-mini {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 12px;
+
+  padding: 36px 20px;
+
+  color: var(--text-light);
+
+  text-align: center;
+}
+
+.empty-mini i {
+  font-size: 2rem;
+
+  color: var(--primary);
+}
+
+/* ==========================================================
+   SHARED SPACING
+========================================================== */
+
+.mt-4 {
+  margin-top: 40px;
+}
+
+.mt-5 {
+  margin-top: 50px;
+}
+
+.mb-4 {
+  margin-bottom: 40px;
+}
+
+.mb-5 {
+  margin-bottom: 50px;
+}
+
+.p-0 {
+  padding: 0;
+}
+
+.w-100 {
+  width: 100%;
+}
+
+.flex {
+  display: flex;
+}
+
+.flex-between {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+}
+
+.flex-center {
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+}
+
+.grid-2 {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 24px;
+}
+
+/* ==========================================================
+   SECTION SPACING
+========================================================== */
+
+section {
+  animation: fadeUp 0.45s ease;
+}
+
+section + section {
+  margin-top: 34px;
+}

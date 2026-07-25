@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Applications | CareerFlow AI</title>
+
+    <!-- Google Font -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="css/style.css" />
+
+    <link rel="stylesheet" href="css/layout.css" />
+
+    <link rel="stylesheet" href="css/components.css" />
+
+    <link rel="stylesheet" href="css/applications.css" />
+
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+
+  <body>
+    <div class="app-container">
+      <!-- ================= SIDEBAR ================= -->
+
+      <aside class="sidebar">
+        <div class="logo">
+          <div class="logo-icon">CF</div>
+
+          <div>
+            <h2>CareerFlow AI</h2>
+
+            <span>Placement Operating System</span>
+          </div>
+        </div>
+
+        <nav class="sidebar-nav">
+          <a href="index.html">
+            <i class="fa-solid fa-house"></i>
+
+            <span>Dashboard</span>
+          </a>
+
+          <a href="applications.html" class="active">
+            <i class="fa-solid fa-briefcase"></i>
+
+            <span>Applications</span>
+          </a>
+
+          <a href="analytics.html">
+            <i class="fa-solid fa-chart-line"></i>
+
+            <span>Analytics</span>
+          </a>
+        </nav>
+
+        <div class="sidebar-footer">
+          <div class="goal-card">
+            <h4>Placement Goal</h4>
+
+            <div class="progress-bar">
+              <div class="progress-fill" id="sidebarProgress"></div>
+            </div>
+
+            <p>
+              <span id="sidebarProgressText"> 0% </span>
+
+              Completed
+            </p>
+          </div>
+        </div>
+      </aside>
+
+      <!-- ================= MAIN ================= -->
+
+      <main class="main-content">
+        <!-- Header -->
+
+        <header class="topbar">
+          <div>
+            <span class="page-label"> Applications </span>
+
+            <h1>Manage Your Applications</h1>
+
+            <p>
+              Track every company, interview, deadline, and offer from one
+              place.
+            </p>
+          </div>
+
+          <button id="openModal" class="primary-btn">
+            <i class="fa-solid fa-plus"></i>
+
+            Add Application
+          </button>
+        </header>
+
+        <!-- Statistics -->
+
+        <section class="stats-grid">
+          <div class="mini-stat">
+            <div class="mini-icon blue">
+              <i class="fa-solid fa-file-circle-check"></i>
+            </div>
+
+            <div>
+              <h3 id="totalApplications">0</h3>
+
+              <span> Applications </span>
+            </div>
+          </div>
+
+          <div class="mini-stat">
+            <div class="mini-icon purple">
+              <i class="fa-solid fa-laptop-code"></i>
+            </div>
+
+            <div>
+              <h3 id="oaCount">0</h3>
+
+              <span> Online Assessments </span>
+            </div>
+          </div>
+
+          <div class="mini-stat">
+            <div class="mini-icon orange">
+              <i class="fa-solid fa-user-check"></i>
+            </div>
+
+            <div>
+              <h3 id="interviewCount">0</h3>
+
+              <span> Interviews </span>
+            </div>
+          </div>
+
+          <div class="mini-stat">
+            <div class="mini-icon green">
+              <i class="fa-solid fa-trophy"></i>
+            </div>
+
+            <div>
+              <h3 id="offerCount">0</h3>
+
+              <span> Offers </span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Toolbar -->
+
+        <section class="toolbar">
+          <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+              type="text"
+              id="searchInput"
+              placeholder="Search company or role..."
+            />
+          </div>
+
+          <select id="statusFilter">
+            <option value="All">All Status</option>
+
+            <option value="Applied">Applied</option>
+
+            <option value="OA">Online Assessment</option>
+
+            <option value="Interview">Interview</option>
+
+            <option value="Offer">Offer</option>
+
+            <option value="Rejected">Rejected</option>
+          </select>
+
+          <select id="sortApplications">
+            <option value="latest">Latest First</option>
+
+            <option value="company">Company Name</option>
+
+            <option value="deadline">Deadline</option>
+
+            <option value="package">Highest Package</option>
+          </select>
+        </section>
+
+        <!-- Applications -->
+
+        <section id="applicationGrid" class="application-grid">
+          <!-- Rendered by JS -->
+        </section>
+
+        <!-- Empty State -->
+
+        <section id="emptyState" class="empty-state hidden">
+          <div class="empty-illustration">
+            <i class="fa-solid fa-rocket"></i>
+          </div>
+
+          <h2>Your Placement Journey Starts Here</h2>
+
+          <p>
+            Start tracking applications, monitor interview progress, and
+            celebrate every offer.
+          </p>
+
+          <button class="primary-btn" id="emptyAddButton">
+            <i class="fa-solid fa-plus"></i>
+
+            Add Your First Application
+          </button>
+        </section>
+
+        <!-- Floating Action Button -->
+
+        <button class="fab" id="floatingAdd">
+          <i class="fa-solid fa-plus"></i>
+        </button>
+
+        <!-- ================= MODAL ================= -->
+
+        <div id="applicationModal" class="modal hidden">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h2>Add New Application</h2>
+
+              <button id="closeModal" class="icon-btn">
+                <i class="fa-solid fa-xmark"></i>
+              </button>
+            </div>
+
+            <form id="applicationForm">
+              <div class="form-grid">
+                <div class="form-group">
+                  <label> Company </label>
+
+                  <input type="text" id="company" required />
+                </div>
+
+                <div class="form-group">
+                  <label> Role </label>
+
+                  <input type="text" id="role" required />
+                </div>
+
+                <div class="form-group">
+                  <label> Location </label>
+
+                  <input type="text" id="location" />
+                </div>
+
+                <div class="form-group">
+                  <label> Package (LPA) </label>
+
+                  <input type="number" id="package" />
+                </div>
+
+                <div class="form-group">
+                  <label> Application Date </label>
+
+                  <input type="date" id="applicationDate" />
+                </div>
+
+                <div class="form-group">
+                  <label> Deadline </label>
+
+                  <input type="date" id="deadline" />
+                </div>
+
+                <div class="form-group">
+                  <label> Status </label>
+
+                  <select id="status">
+                    <option value="Applied">Applied</option>
+
+                    <option value="OA">Online Assessment</option>
+
+                    <option value="Interview">Interview</option>
+
+                    <option value="Offer">Offer</option>
+
+                    <option value="Rejected">Rejected</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label> Job Link </label>
+
+                  <input type="url" id="jobLink" placeholder="https://" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label> Notes </label>
+
+                <textarea
+                  id="notes"
+                  rows="4"
+                  placeholder="Interview experience, recruiter details, preparation notes..."
+                ></textarea>
+              </div>
+
+              <div class="modal-actions">
+                <button type="button" id="cancelBtn" class="secondary-btn">
+                  Cancel
+                </button>
+
+                <button type="submit" class="primary-btn">
+                  Save Application
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script src="js/storage.js"></script>
+
+    <script src="js/utils.js"></script>
+
+    <script src="js/applications.js"></script>
+  </body>
+</html>
