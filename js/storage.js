@@ -1,5 +1,5 @@
 /* ==========================================================
-   CareerFlow AI
+   CareerFlow
    storage.js
    Handles LocalStorage CRUD Operations
 ========================================================== */
@@ -379,40 +379,30 @@ const StorageManager = (() => {
    Weekly Activity
 ========================================== */
 
-function getWeeklyActivity() {
-
+  function getWeeklyActivity() {
     const applications = getApplications();
 
     const now = Date.now();
 
     const sevenDays = 7 * 24 * 60 * 60 * 1000;
 
-    const weeklyApplications = applications.filter(app => {
+    const weeklyApplications = applications.filter((app) => {
+      if (!app.applicationDate) return false;
 
-        if (!app.applicationDate) return false;
+      const applicationTime = new Date(app.applicationDate).getTime();
 
-        const applicationTime = new Date(app.applicationDate).getTime();
-
-        return (now - applicationTime) <= sevenDays &&
-               applicationTime <= now;
-
+      return now - applicationTime <= sevenDays && applicationTime <= now;
     });
 
     return {
+      applications: weeklyApplications.length,
 
-        applications: weeklyApplications.length,
+      interviews: weeklyApplications.filter((app) => app.status === "Interview")
+        .length,
 
-        interviews: weeklyApplications.filter(
-            app => app.status === "Interview"
-        ).length,
-
-        offers: weeklyApplications.filter(
-            app => app.status === "Offer"
-        ).length
-
+      offers: weeklyApplications.filter((app) => app.status === "Offer").length,
     };
-
-}
+  }
   return {
     getApplications,
 

@@ -1,5 +1,5 @@
 /* ==========================================================
-   CareerFlow AI
+   CareerFlow
    dashboard.js
 ========================================================== */
 
@@ -309,7 +309,7 @@ function renderUpcomingInterviews() {
 }
 
 function comingSoon(feature) {
-    alert(`${feature} is coming soon! 🚀`);
+  alert(`${feature} is coming soon! 🚀`);
 }
 
 /* ==========================================
